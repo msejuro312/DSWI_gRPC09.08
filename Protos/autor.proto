@@ -1,3 +1,25 @@
 syntax = "proto3";
 
 option csharp_namespace = "Servicio_GRPC.Protos";
+
+service AutorS{
+	rpc GetAll(Empty) returns (Autores);
+	rpc GetById(AutorId) returns (Autor);
+}
+
+message Empty{}
+
+message AutorId{
+	string id = 1;
+}
+
+message Autor{
+	string AutorId = 1;
+    string Nombre = 2;
+	string Nacionalidad = 3;
+}
+
+message Autores{
+	//repeated para devolver listas
+	repeated Autor items = 1;
+}

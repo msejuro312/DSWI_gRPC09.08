@@ -5,6 +5,8 @@ VisualStudioVersion = 17.5.33414.496
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Servicio_GRPC", "Servicio_GRPC.csproj", "{FB9BF50E-1114-4F57-B6C3-189DF574164D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApp", "..\WebApp\WebApp.csproj", "{3DCCA788-1E11-4AB3-A725-3E8D9F9403D9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{FB9BF50E-1114-4F57-B6C3-189DF574164D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FB9BF50E-1114-4F57-B6C3-189DF574164D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FB9BF50E-1114-4F57-B6C3-189DF574164D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3DCCA788-1E11-4AB3-A725-3E8D9F9403D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3DCCA788-1E11-4AB3-A725-3E8D9F9403D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3DCCA788-1E11-4AB3-A725-3E8D9F9403D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3DCCA788-1E11-4AB3-A725-3E8D9F9403D9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

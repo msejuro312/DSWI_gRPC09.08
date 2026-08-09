@@ -11,6 +11,7 @@ service Greeter {
   rpc SayHello (HelloRequest) returns (HelloReply);
 }
 
+//Todos los atributos son string
 // The request message containing the user's name.
 message HelloRequest {
   string name = 1;
